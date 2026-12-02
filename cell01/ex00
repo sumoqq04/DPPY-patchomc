@@ -1,1 +1,6 @@
 
+first_name = "Pattanan"
+last_name = "Chomchei"
+
+print(first_name)
+print(last_name)
