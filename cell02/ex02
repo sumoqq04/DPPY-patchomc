@@ -1,1 +1,11 @@
 
+#!/usr/bin/env python3
+
+password = "0420"
+
+user_password = input("Enter your password: ")
+
+if user_password == password:
+    print("ACCESS GRANTED")
+else:
+    print("ACCESS DENIED")
